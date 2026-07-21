@@ -1428,9 +1428,12 @@ Version      : 1.0
     }
 
     .about-image-part img {
-        display: inline-block;
-        margin-left: auto;
-        margin-right: auto;
+        display: block;
+        width: 90vw;
+        max-width: 90vw;
+        /* Break out of the container padding and center at 90vw */
+        margin-left: calc(50% - 45vw);
+        margin-right: calc(50% - 45vw);
     }
 }
 
