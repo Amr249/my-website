@@ -1422,6 +1422,16 @@ Version      : 1.0
     .about-area {
         padding: 60px 0;
     }
+
+    .about-image-part {
+        text-align: center;
+    }
+
+    .about-image-part img {
+        display: inline-block;
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
 
 /* Phones */

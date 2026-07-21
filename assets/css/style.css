@@ -1,4 +1,4 @@
-/*
+﻿/*
 * ----------------------------------------------------------------------------------------
 Author       : Tanvir Hossain
 Template Name: Wize - Creative Personal Portfolio
@@ -1250,6 +1250,14 @@ html {
     background: -webkit-linear-gradient(#fff, #696969);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+
+.hero-content h1 .hero-accent {
+    background: none;
+    -webkit-background-clip: border-box;
+    background-clip: border-box;
+    -webkit-text-fill-color: #beed35;
+    color: #beed35;
 }
 
 .hero-btns {
